@@ -11,7 +11,7 @@ Drill down of subgroups of students, based on data from SAIS. Groups reported ar
 
 | ReadOn     | AzMERIT | Definition                                                        |
 |---------   |:-------:|-------------------------------------------------------------------|
-| **All**    |  **X**  | All students = Includes all students with no subgroup   breakdown |
+| **All Students**    |  **X**  | All students = Includes all students with no subgroup   breakdown |
 | **Male**   |  **M**  | Students who reported Male as their gender   |
 | **Female** |  **F**  | Students who reported Female as their gender |
 | **Hispanic**         |  **H**  | Hispanic/Latino = Students of any race who identify as   Hispanic or Latino                                                                                                                  |
