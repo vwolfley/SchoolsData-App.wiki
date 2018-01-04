@@ -58,7 +58,6 @@ Drill down of subgroups of students, based on data from SAIS. Groups reported ar
 | **Grade 8 Enrolled Algebra 1**        | MATH Grade 8 Algebra I    | 8 | 10 | Students enrolled in grade 8 taking AzMERIT Algebra 1      | 
 | **Grade 8 Enrolled Algebra 2**        | MATH Grade 8 Algebra II    | 9 | 11 | Students enrolled in grade 8 taking AzMERIT Algebra 2      |
 | **Grade 8 Enrolled Geometry**        | MATH Grade 8 Geometry    | 10 | 12 | Students enrolled in grade 8 taking AzMERIT Geometry      | 
-
 | **Algebra I**      | Algebra I    | 7           |    13   | AzMERIT end of course Algebra I       | 
 | **Algebra II**     | Algebra II   | 8           |    14   | AzMERIT end of course Algebra II and MSAA/NCSC grade 11      | 
 | **Geometry**     | Geometry   | 9           |   15    | AzMERIT end of course Geometry     | 
