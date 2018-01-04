@@ -53,8 +53,8 @@ Drill down of subgroups of students, based on data from SAIS. Groups reported ar
 | **Grade 5**      | MATH Grade 5    | 3          |  5  | AzMERIT and MSAA/NCSC Grade 5      | 
 | **Grade 6**      | MATH Grade 6    | 4          |  6  | AzMERIT and MSAA/NCSC Grade 6       | 
 | **Grade 7**      | MATH Grade 7    | 5          |  7  | AzMERIT and MSAA/NCSC Grade 7      | 
-| **Grade 8 Enrolled All Math Assessment** | MATH Grade 8 All   | 6           |   8    | Students enrolled in grade 8 taking at least one of the following assessments (AzMERIT or MSAA grade 8 math assessment, Algebra 1, Algebra 2, Geometry)       | 
-| **Grade 8 Enrolled Grade 8 Assessment** | MATH Grade 8   | 7 | 9 | Students enrolled in Grade 8 taking the AzMERIT or MSAA Grade 8 Math Assessment      | 
+| **Grade 8 Enrolled Grade 8 Assessment** | MATH Grade 8   | 7 | 8 | Students enrolled in Grade 8 taking the AzMERIT or MSAA Grade 8 Math Assessment      | 
+| **Grade 8 Enrolled All Math Assessment** | MATH Grade 8 All   | 6           |   9    | Students enrolled in grade 8 taking at least one of the following assessments (AzMERIT or MSAA grade 8 math assessment, Algebra 1, Algebra 2, Geometry)       | 
 | **Grade 8 Enrolled Algebra 1**        | MATH Grade 8 Algebra I    | 8 | 10 | Students enrolled in grade 8 taking AzMERIT Algebra 1      | 
 | **Grade 8 Enrolled Algebra 2**        | MATH Grade 8 Algebra II    | 9 | 11 | Students enrolled in grade 8 taking AzMERIT Algebra 2      |
 | **Grade 8 Enrolled Geometry**        | MATH Grade 8 Geometry    | 10 | 12 | Students enrolled in grade 8 taking AzMERIT Geometry      | 
