@@ -3,8 +3,8 @@
 ## Content Area  
 The content area of the assessment
 
-* 677 = MATH 
 * 675 = ELA - English Language Arts
+* 677 = MATH 
 
 ## Subgroup/Ethnicity  
 Drill down of subgroups of students, based on data from SAIS. Groups reported are:  
