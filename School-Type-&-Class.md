@@ -2,6 +2,7 @@
 * Public
 * Charter
 * Private
+* BIA
 
 **EntityType**
 * State
