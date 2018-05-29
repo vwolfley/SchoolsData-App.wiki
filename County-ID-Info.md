@@ -1,5 +1,3 @@
-## County ID Info	
-
 | GEOID | EntityID | County            |
 |-------|:--------:|-------------------|
 | 04000 |    -1    | Statewide         |
