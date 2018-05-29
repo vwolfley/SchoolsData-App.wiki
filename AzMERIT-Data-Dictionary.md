@@ -1,5 +1,3 @@
-## AzMERIT Data Dictionary
-
 ## Content Area  
 The content area of the assessment
 
