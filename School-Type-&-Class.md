@@ -1,16 +1,16 @@
-**EntityClass**
+### **EntityClass**
 * Public
 * Charter
 * Private
 * BIA
 
-**EntityType**
+### **EntityType**
 * State
 * County
 * District
 * School
 
-**DistrictType**
+### **DistrictType**
 * Accommodation
 * Charter
 * Elementary
@@ -24,7 +24,7 @@
 * Unified
 * Vocational/Technical
 
-**SchoolType**
+### **SchoolType**
 * Accommodation
 * Elementary
 * Head Start
