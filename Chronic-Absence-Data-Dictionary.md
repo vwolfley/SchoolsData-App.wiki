@@ -15,12 +15,25 @@
 *  1 = Yes
 
 ### **Grades** 
-* 1 = grade 1
-* 2 = grade 2
-* 3 = grade 3
-* KG = Kindergarten
-* PS = Preschool
-* UE = Ungraded elementary
+
+| Grade | GradeLevel | GLevel |
+|:----:|:-----------:|:------:|
+| Preschool | PS | -1 |
+| Kindergarten | KG | 0 |
+| 1st Grade | 1 | 1 |
+| 2nd Grade | 2 | 2 |
+| 3rd Grade | 3 | 3 |
+| 4th Grade | 4 | 4 |
+| 5th Grade | 5 | 5 |
+| 6th Grade | 6 | 6 |
+| 7th Grade | 7 | 7 |
+| 8th Grade | 8 | 8 |
+| 9th Grade | 9 | 9 |
+| 10th Grade | 10 | 10 |
+| 11th Grade | 11 | 11 |
+| 12th Grade | 12 | 12 |
+| Ungraded Elementary | UE | 99 |
+| All | All | 100 |
 
 ### **Counts**
 * The number of students who missed 10% or more school days
