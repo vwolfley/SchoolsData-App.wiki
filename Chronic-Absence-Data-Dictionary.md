@@ -1,3 +1,10 @@
+> **Chronic absence** is defined as missing 10 percent or greater of the total number of days enrolled during the school year for any reason. It includes both excused, unexcused, out-of-school suspensions, and in-school suspensions that last more than one-half of the school day.
+
+**For the State of Arizona that means missing 18 or more days of school in a school year.**
+
+### **Counts**
+* The number of students who missed 10% or more school days
+
 ### **English Language Learner (ELL)**
 * 0 = not ELL
 * 1 = student has an ELL need but is not receiving ELL services
@@ -33,7 +40,6 @@
 | 11th Grade | 11 | 11 |
 | 12th Grade | 12 | 12 |
 | Ungraded Elementary | UE | 99 |
-| All | All | 100 |
+| All Students | All | 100 |
 
-### **Counts**
-* The number of students who missed 10% or more school days
+
