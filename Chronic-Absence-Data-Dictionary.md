@@ -17,6 +17,10 @@
 * Students marked as a 1, 2, 4, or 5 are considered an ELL for that particular fiscal year.
 * Students marked as 0, 3, or 7 are not considered as EL for that particular fiscal year.
 
+**Convert all to either a 0 or 1**
+* 0 = No
+* 1 = Yes
+
 ### **SPED & FRL**
 *  0 = No
 *  1 = Yes
